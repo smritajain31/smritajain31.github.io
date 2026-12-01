@@ -1501,21 +1501,6 @@
    "via": "Wikipedia"
   },
   {
-   "id": "landmark-visitation",
-   "cats": [
-    "community",
-    "company"
-   ],
-   "title": "Landmark Visitation Initiative merchandise",
-   "source": "TAG Studio Store",
-   "kind": "Fundraising design",
-   "date": "2026",
-   "url": "https://store.theaquariogroup.com/",
-   "summary": "Pins, bags, caps and totes designed to support the campaign to landmark Visitation Academy and Monastery in Bay Ridge, with all sales donated to the initiative.",
-   "status": "own-site",
-   "via": "TAG Studio Store"
-  },
-  {
    "id": "sickle-cell",
    "cats": [
     "community"

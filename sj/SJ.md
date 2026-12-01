@@ -65,6 +65,9 @@ Smrita Rani Borah, Payal Jain, and other designers or artists named Jain. Unrela
    **Also never publish:** birth date, phone numbers, home address, family members' details,
    health, finances, or anything about other private people. Do not copy her photos or
    anyone's images into the repo.
+   **Merchandise or fundraisers for another organization's cause:** do not add them unless
+   Smrita confirms in writing that the organization approved it. When unsure, leave it out
+   and ask in the private report.
 7. **Build and check.** `python3 sj/build.py --check`, then `python3 sj/build.py`.
    Open `archive/index.html` and the home page in a headless browser and look at them.
 8. **Propose, don't publish.** Commit to a new branch `sj/YYYY-MM-DD` and open a pull
